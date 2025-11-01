@@ -1,2 +1,2 @@
-# analise_de_cat
-Projeto da matéria de Tecnologia e Sociedade onde desenvolvemos um dashboard para o acompanhamento de CATs (Comunicação de Acidente do Trabalho).
+# Análise de CAT
+O projeto envolve um script em Python que é responsável tanto por tratar e consolidar os dados de uma base pública do governo, quanto gerar um dashboard completo para realizar a análise dos dados de forma dinâmica através do CSV.
